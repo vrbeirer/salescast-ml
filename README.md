@@ -310,7 +310,7 @@ It demonstrates:
 
 # 👨‍💻 Author
 
-**Pranav**  
+**[Pranav Patil](https://pranav4.me/)**<br>
 Machine Learning Engineer | AI Engineer
 
 ---
